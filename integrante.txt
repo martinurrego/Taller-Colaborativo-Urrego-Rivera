@@ -1,0 +1,3 @@
+Martin Francisco Urrego Rivera
+
+He aprendido a crear repositorios, y ramas en GitHub, un poco de comandos de windows, sentencias de python y usar bootstrap para colocar cosas esteticas a nuestras paginas.
